@@ -3,6 +3,9 @@
   width: 100%;
   gap: var(--site-gap-4);
   padding: var(--site-padding-4);
+  border-color: var(--site-roadmap-card-border-color);
+  background: var(--site-roadmap-card-background);
+  box-shadow: var(--site-roadmap-card-shadow);
   transition:
     opacity 180ms ease,
     transform 180ms ease,
@@ -12,14 +15,14 @@
 
 .card:not(.cardCompleted):hover,
 .card:not(.cardCompleted):focus-within {
-  border-color: rgb(var(--site-color-accent-500-rgb) / 0.2);
-  box-shadow: 0 30px 72px rgb(8 19 29 / 0.16);
+  border-color: var(--site-roadmap-card-border-color-hover);
+  box-shadow: var(--site-roadmap-card-shadow-hover);
   transform: translateY(-0.125rem);
 }
 
 .cardCompleted {
-  opacity: 0.58;
-  filter: grayscale(1);
+  opacity: var(--site-roadmap-card-completed-opacity);
+  filter: var(--site-roadmap-card-completed-filter);
 }
 
 .content {
@@ -63,12 +66,6 @@
 .applicationLabel {
   color: var(--site-color-brand-900);
   font-weight: var(--site-font-weight-bold);
-}
-
-:global([data-theme="dark"]) .card:not(.cardCompleted):hover,
-:global([data-theme="dark"]) .card:not(.cardCompleted):focus-within {
-  border-color: rgb(var(--site-color-accent-glow-rgb) / 0.22);
-  box-shadow: 0 26px 64px rgb(0 0 0 / 0.36);
 }
 
 @media screen and (min-width: 768px) {
