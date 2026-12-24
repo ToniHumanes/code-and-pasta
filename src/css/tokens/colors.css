@@ -32,6 +32,8 @@
 :root {
   --site-color-surface-0: #ffffff;
   --site-color-surface-100: #f4f9ff;
+  --site-color-ink-700: #182a39;
+  --site-color-ink-800: #0f1f2c;
   --site-color-ink-900: #08131d;
   --site-color-ink-950: #061019;
 }
@@ -40,6 +42,7 @@
 :root {
   --site-color-surface-0-rgb: 255 255 255;
   --site-color-ink-900-rgb: 8 19 29;
+  --site-color-ink-950-rgb: 6 16 25;
   --site-color-accent-500-rgb: 0 106 255;
   --site-color-accent-glow-rgb: 255 255 255;
   --site-color-footer-link-rgb: 235 243 250;
@@ -100,6 +103,25 @@
   --site-cta-primary-color: var(--site-color-surface-0);
   --site-cta-primary-shadow: 0 18px 38px rgb(18 42 63 / 0.18);
   --site-cta-primary-shadow-hover: 0 22px 44px rgb(18 42 63 / 0.24);
+  --site-roadmap-card-background:
+    linear-gradient(
+      145deg,
+      rgb(var(--site-color-surface-0-rgb) / 0.98) 0%,
+      rgb(var(--site-color-accent-500-rgb) / 0.07) 100%
+    ),
+    var(--site-color-surface-0);
+  --site-roadmap-card-border-color: rgb(
+    var(--site-color-accent-500-rgb) / 0.14
+  );
+  --site-roadmap-card-border-color-hover: rgb(
+    var(--site-color-accent-500-rgb) / 0.28
+  );
+  --site-roadmap-card-shadow: 0 20px 52px
+    rgb(var(--site-color-ink-900-rgb) / 0.1);
+  --site-roadmap-card-shadow-hover: 0 28px 68px
+    rgb(var(--site-color-ink-900-rgb) / 0.16);
+  --site-roadmap-card-completed-opacity: 0.72;
+  --site-roadmap-card-completed-filter: grayscale(0.55);
 }
 
 /* Semantic overrides */
@@ -107,4 +129,19 @@
   --site-cta-primary-color: var(--site-color-ink-900);
   --site-cta-primary-shadow: 0 18px 38px rgb(0 0 0 / 0.24);
   --site-cta-primary-shadow-hover: 0 22px 44px rgb(0 0 0 / 0.3);
+  --site-roadmap-card-background: linear-gradient(
+    180deg,
+    var(--site-color-ink-700),
+    var(--site-color-ink-800)
+  );
+  --site-roadmap-card-border-color: rgb(var(--site-color-surface-0-rgb) / 0.14);
+  --site-roadmap-card-border-color-hover: rgb(
+    var(--site-color-surface-0-rgb) / 0.24
+  );
+  --site-roadmap-card-shadow: 0 22px 64px
+    rgb(var(--site-color-ink-950-rgb) / 0.24);
+  --site-roadmap-card-shadow-hover: 0 26px 64px
+    rgb(var(--site-color-ink-950-rgb) / 0.3);
+  --site-roadmap-card-completed-opacity: 0.78;
+  --site-roadmap-card-completed-filter: grayscale(0.6);
 }

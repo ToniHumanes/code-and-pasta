@@ -14,10 +14,27 @@ type RoadmapItem = {
 
 const ROADMAP_ITEMS: RoadmapItem[] = [
   {
-    title: "Libro de Pro Git",
-    description: "Profundizando en cómo funciona Git por dentro.",
+    title: "Pro Git",
+    description:
+      "Una mirada en profundidad a cómo funciona Git detrás de los comandos que utilizo cada día.",
     applicationText:
-      "Mejor control de ramas, decisiones más claras en merge o rebase y menos errores en el día a día.",
+      "Trabajar con ramas e historiales con más confianza y tomar mejores decisiones al hacer merge o rebase.",
+    isCompleted: true,
+  },
+  {
+    title: "Inspirado",
+    description:
+      "Principios para crear productos tecnológicos que los clientes realmente valoran.",
+    applicationText:
+      "Descubrir problemas que merece la pena resolver y equilibrar las necesidades de los clientes, el negocio y la tecnología.",
+    isCompleted: true,
+  },
+  {
+    title: "The Mom Test",
+    description:
+      "Una guía para mantener mejores conversaciones con los clientes y validar una idea de negocio sin depender de opiniones complacientes.",
+    applicationText:
+      "Hacer preguntas que revelen problemas y comportamientos reales, evitando respuestas amables que pueden llevar a conclusiones equivocadas.",
     isCompleted: false,
   },
 ];
@@ -43,7 +60,7 @@ export default function RoadmapPage(): ReactNode {
             />
 
             <ol className={styles.list}>
-              {ROADMAP_ITEMS.map((item) => (
+              {[...ROADMAP_ITEMS].reverse().map((item) => (
                 <li key={item.title} className={styles.item}>
                   <RoadmapCard className={styles.card} {...item} />
                 </li>
