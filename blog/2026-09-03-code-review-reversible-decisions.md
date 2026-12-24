@@ -4,7 +4,6 @@ title: "No todas las discusiones de una Pull Request merecen ser ganadas"
 description: "Un debate en una Pull Request sobre legibilidad, duplicación y riesgo que me recordó que no todas las discusiones técnicas merecen la misma importancia."
 image: ./img/pr-decision.webp
 tags: [development, pull-request, teamwork]
-draft: true
 # slug: custom-post-slug
 ---
 
